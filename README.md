@@ -40,4 +40,4 @@ Some cells, especially Random Forest training and hyperparameter tuning, may tak
 
 ## Limitations
 
-The dataset is synthetic, so the results might not fully reflect real fashion retail demand. The models also use recorded sales and don't include factors such as stock availability or promotions.
+The dataset is synthetic so the results might not fully reflect real fashion retail demand. The models also use recorded sales and don't include factors such as stock availability or promotions.
