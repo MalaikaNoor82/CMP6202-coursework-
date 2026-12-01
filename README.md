@@ -2,17 +2,21 @@
 
 ## About My Project
 
-For this coursework I used **machine learning** to predict weekly fashion product demand.
+For this coursework I used machine learning to predict weekly fashion product demand using previous sales data.
 
-## Models Used
+I trained and compared three regression models to see which could make the most accurate predictions. I completed the project using Python in Google Colab.
 
-I tested three regression models:
+## Dataset
 
-- Linear Regression
-- Decision Tree
-- Random Forest
+I used the Global Fashion Retail Stores Dataset by Ric Gomes from Kaggle.
 
-## Results
+Dataset link: https://www.kaggle.com/datasets/ricgomes/global-fashion-retail-stores-dataset
 
-**Random Forest** performed best overall with a test MAE of **17.96 units**.
+**Licence:** CC BY 4.0
+
+I used two files from the dataset:
+- `transactions.csv`
+- `products.csv`
+
+I cleaned the transaction data and grouped the sales into weekly demand for each store, product category and subcategory.
 
