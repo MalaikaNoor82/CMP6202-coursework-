@@ -27,7 +27,7 @@ I cleaned the transaction data and grouped the sales into weekly demand for each
 3. Download the Global Fashion Retail Stores Dataset from the Kaggle link above.
 4. In Google Drive, create a folder called `CMP6202_Fashion_Project` inside My Drive.
 5. Upload `transactions.csv` and `products.csv` into that folder.
-6. Run the notebook cells from the beginning. When Google Colab asks for permission to access your Google Drive, allow access so it's able load the dataset files.
+6. Run the notebook cells from the beginning. When Google Colab asks for permission to access your Google Drive allow it access so it's able load the dataset files.
 
 The notebook uses Python with libraries including pandas, NumPy, Matplotlib, Seaborn and scikit-learn. These are normally available in Google Colab.
 
