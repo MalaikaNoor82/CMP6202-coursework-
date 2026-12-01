@@ -1,6 +1,6 @@
 # CMP6202 - Fashion Demand Forecasting
 
-## About the Project
+## About My Project
 
 For this coursework I used **machine learning** to predict weekly fashion product demand.
 
